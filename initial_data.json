@@ -1,0 +1,398 @@
+﻿[
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "6048",
+        "type":  "入荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  4417.3499999999995,
+        "product":  "古今嵯峨米",
+        "date":  "2022-01-12"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "入荷",
+        "remarks":  "出荷数",
+        "qty":  5430,
+        "product":  "古今嵯峨米",
+        "date":  "2022-11-01"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  1000,
+        "product":  "古今嵯峨米",
+        "date":  "2023-03-13"
+    },
+    {
+        "staff":  "324",
+        "destination":  "17820",
+        "type":  "出荷",
+        "remarks":  "500gÁE0",
+        "qty":  980,
+        "product":  "古今嵯峨米",
+        "date":  "2023-03-15"
+    },
+    {
+        "staff":  "560",
+        "destination":  "24192",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  1000,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-12"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  960,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-13"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  900,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-13"
+    },
+    {
+        "staff":  "700",
+        "destination":  "3500",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  879,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-14"
+    },
+    {
+        "staff":  "560",
+        "destination":  "18144",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  874,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-16"
+    },
+    {
+        "staff":  "560",
+        "destination":  "24192",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  844,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-21"
+    },
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "6048",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  804,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-22"
+    },
+    {
+        "staff":  "583.20000000000005",
+        "destination":  "5832",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  794,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-25"
+    },
+    {
+        "staff":  "540",
+        "destination":  "5400",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  784,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-26"
+    },
+    {
+        "staff":  "560",
+        "destination":  "36288",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  774,
+        "product":  "古今嵯峨米",
+        "date":  "2024-03-26"
+    },
+    {
+        "staff":  "560",
+        "destination":  "3628.8",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  714,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-01"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  708,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-01"
+    },
+    {
+        "staff":  "560",
+        "destination":  "36288",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  688,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-04"
+    },
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "4234",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  628,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-08"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  621,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-08"
+    },
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "6048",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  611,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-09"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  601,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-11"
+    },
+    {
+        "staff":  "700",
+        "destination":  "3500",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  600,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-12"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "出荷数",
+        "qty":  595,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-16"
+    },
+    {
+        "staff":  "560",
+        "destination":  "26611",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  555,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-19"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  511,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-22"
+    },
+    {
+        "staff":  "540",
+        "destination":  "5400",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  509,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-23"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  499,
+        "product":  "古今嵯峨米",
+        "date":  "2024-04-23"
+    },
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "6048",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  498,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-02"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  488,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-02"
+    },
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "6048",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  468,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-03"
+    },
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  458,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-09"
+    },
+    {
+        "staff":  "604.79999999999995",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "出荷数",
+        "qty":  451,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-09"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  448,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-17"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "出荷数",
+        "qty":  438,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-17"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  398,
+        "product":  "古今嵯峨米",
+        "date":  "2024-05-17"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  378,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-01"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  376.56,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-02"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  374.4,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-04"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  354.4,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-04"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  344.4,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-04"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "出荷数",
+        "qty":  317.4,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-05"
+    },
+    {
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  316.4,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-07"
+    },
+    {
+        "staff":  "378",
+        "destination":  "18900",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  315.4,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-07"
+    },
+    {
+        "staff":  "700",
+        "destination":  "3500",
+        "type":  "出荷",
+        "remarks":  "竹紙イベンチE/t\u003e\u003crPh sb=\"0\" eb=\"1\"\u003e\u003ct\u003eタケ",
+        "qty":  300.4,
+        "product":  "古今嵯峨米",
+        "date":  "2024-06-07"
+    }
+]

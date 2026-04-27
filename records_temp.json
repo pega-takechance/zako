@@ -1,0 +1,2962 @@
+﻿[
+    {
+        "qty":  30,
+        "staff":  "下山",
+        "destination":  "入荷",
+        "type":  "入荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "2月13日"
+    },
+    {
+        "qty":  27,
+        "staff":  "下山",
+        "destination":  "食味会",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "2月13日"
+    },
+    {
+        "qty":  3,
+        "staff":  "下山",
+        "destination":  "木津川市役所",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "2月17日"
+    },
+    {
+        "qty":  96,
+        "staff":  "下山",
+        "destination":  "入荷(訂正前ラベル)",
+        "type":  "入荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "2月17日"
+    },
+    {
+        "qty":  20,
+        "staff":  "下山",
+        "destination":  "社員分",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "2月17日"
+    },
+    {
+        "qty":  2,
+        "staff":  "下山",
+        "destination":  "吉田さん",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "2月26日"
+    },
+    {
+        "qty":  1,
+        "staff":  "下山",
+        "destination":  "写真撮影",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月2日"
+    },
+    {
+        "qty":  21,
+        "staff":  "下山",
+        "destination":  "在庫管理",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月2日"
+    },
+    {
+        "qty":  2,
+        "staff":  "下山",
+        "destination":  "ファーマーズ",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月6日"
+    },
+    {
+        "qty":  10,
+        "staff":  "下山",
+        "destination":  "景勝活動日",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月6日"
+    },
+    {
+        "qty":  10,
+        "staff":  "下山",
+        "destination":  "冬夏",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月18日"
+    },
+    {
+        "qty":  120,
+        "staff":  "",
+        "destination":  "入荷",
+        "type":  "入荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月18日"
+    },
+    {
+        "qty":  10,
+        "staff":  "下山",
+        "destination":  "マリオット",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月26日"
+    },
+    {
+        "qty":  10,
+        "staff":  "下山",
+        "destination":  "京都府発表会",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "3月26日"
+    },
+    {
+        "qty":  5,
+        "staff":  "下山",
+        "destination":  "ROKU",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月4日"
+    },
+    {
+        "qty":  4,
+        "staff":  "下山",
+        "destination":  "毎日放送",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月4日"
+    },
+    {
+        "qty":  224,
+        "staff":  "下山",
+        "destination":  "入荷",
+        "type":  "入荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月4日"
+    },
+    {
+        "qty":  2,
+        "staff":  "清本",
+        "destination":  "GoodNature",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月13日"
+    },
+    {
+        "qty":  2,
+        "staff":  "下山",
+        "destination":  "QUESTION",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月15日"
+    },
+    {
+        "qty":  13,
+        "staff":  "下山",
+        "destination":  "上賀茂本山活動",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月20日"
+    },
+    {
+        "qty":  1,
+        "staff":  "下山",
+        "destination":  "山下さん",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月20日"
+    },
+    {
+        "qty":  5,
+        "staff":  "下山",
+        "destination":  "商工会議所",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月23日"
+    },
+    {
+        "qty":  4,
+        "staff":  "下山",
+        "destination":  "二尊院",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月24日"
+    },
+    {
+        "qty":  2,
+        "staff":  "下山",
+        "destination":  "唐長",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月24日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "無印木村さん",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月24日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "無印佐々木さん",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月24日"
+    },
+    {
+        "qty":  3,
+        "staff":  "清本",
+        "destination":  "無印二条竹林",
+        "type":  "出荷",
+        "product":  "鹿背山ペールエール ",
+        "date":  "4月25日"
+    },
+    {
+        "qty":  293,
+        "staff":  "",
+        "destination":  "",
+        "type":  "入荷",
+        "product":  "小倉山ペールエール",
+        "date":  "5月20日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "5月20日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "5月22日"
+    },
+    {
+        "qty":  28,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "5月26日"
+    },
+    {
+        "qty":  19,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "6月1日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "6月7日"
+    },
+    {
+        "qty":  13,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "6月12日"
+    },
+    {
+        "qty":  200,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "6月20日"
+    },
+    {
+        "qty":  10,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "6月24日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "6月25日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "7月3日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "7月4日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "9月3日"
+    },
+    {
+        "qty":  7,
+        "staff":  "",
+        "destination":  "その他",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "9月3日"
+    },
+    {
+        "qty":  578,
+        "staff":  "78",
+        "destination":  "",
+        "type":  "入荷",
+        "product":  "小倉山ペールエール",
+        "date":  "1月22日"
+    },
+    {
+        "qty":  18,
+        "staff":  "60",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "1月22日"
+    },
+    {
+        "qty":  10,
+        "staff":  "50",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "2月6日"
+    },
+    {
+        "qty":  100,
+        "staff":  "50",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "2月6日"
+    },
+    {
+        "qty":  2,
+        "staff":  "48",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "2月13日"
+    },
+    {
+        "qty":  2,
+        "staff":  "46",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "2月13日"
+    },
+    {
+        "qty":  100,
+        "staff":  "46",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "3月6日"
+    },
+    {
+        "qty":  3,
+        "staff":  "43",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "3月6日"
+    },
+    {
+        "qty":  10,
+        "staff":  "33",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "3月26日"
+    },
+    {
+        "qty":  100,
+        "staff":  "33",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "4月6日"
+    },
+    {
+        "qty":  2,
+        "staff":  "31",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "4月22日"
+    },
+    {
+        "qty":  1,
+        "staff":  "30",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "4月23日"
+    },
+    {
+        "qty":  5,
+        "staff":  "25",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "4月24日"
+    },
+    {
+        "qty":  6,
+        "staff":  "19",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "小倉山ペールエール",
+        "date":  "4月25日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月5日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月5日"
+    },
+    {
+        "qty":  10,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月6日"
+    },
+    {
+        "qty":  52,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月7日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月11日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "56",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月11日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "54",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月16日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "50",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月18日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "48",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月19日"
+    },
+    {
+        "qty":  10,
+        "staff":  "",
+        "destination":  "41",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月19日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "41",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月19日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "41",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月19日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "39",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月20日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "38",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月24日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "34",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月24日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "33",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月24日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "33",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月24日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "33",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月24日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "32",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月26日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "26",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月26日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "24",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月27日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "20",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月28日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "20",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月31日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "229",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "1月31日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "228",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月4日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "227",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月7日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "222",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月7日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "218",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月10日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "217",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月10日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "215",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月15日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "213",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月16日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "211",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月17日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "209",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月21日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "209",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月24日"
+    },
+    {
+        "qty":  206,
+        "staff":  "",
+        "destination":  "209",
+        "type":  "入荷",
+        "product":  "たけのこカレー",
+        "date":  "2月24日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "207",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月24日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "207",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月24日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "205",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "2月25日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "201",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月3日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "199",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月7日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "198",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月7日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "197",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月8日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "196",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月9日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "195",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月10日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "194",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月11日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "192",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月14日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "191",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月16日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "189",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月17日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "186",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月20日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "182",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "3月24日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "176",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月5日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "174",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月6日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "159",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月15日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "158",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月16日"
+    },
+    {
+        "qty":  10,
+        "staff":  "",
+        "destination":  "150",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月17日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "149",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月18日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "148",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月20日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "146",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月26日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "134",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "4月28日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "129",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月4日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "129",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月6日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "117",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月9日"
+    },
+    {
+        "qty":  8,
+        "staff":  "",
+        "destination":  "109",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月15日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "107",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月20日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "106",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月20日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "105",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月23日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "102",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月24日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "102",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月29日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "99",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "5月29日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "98",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "6月2日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "86",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "6月13日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "85",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "7月1日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "84",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "7月20日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "82",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "7月20日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "80",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "7月20日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "78",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "7月25日"
+    },
+    {
+        "qty":  20,
+        "staff":  "",
+        "destination":  "58",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "8月5日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "54",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "8月12日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "51",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "8月15日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "48",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "8月17日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "45",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "8月17日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "44",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "8月24日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "43",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "9月6日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "42",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "9月6日"
+    },
+    {
+        "qty":  25,
+        "staff":  "",
+        "destination":  "26",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "9月7日"
+    },
+    {
+        "qty":  221,
+        "staff":  "251",
+        "destination":  "277",
+        "type":  "入荷",
+        "product":  "たけのこカレー",
+        "date":  "9月7日"
+    },
+    {
+        "qty":  40,
+        "staff":  "",
+        "destination":  "257",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "9月7日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "256",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "9月7日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "244",
+        "type":  "出荷",
+        "product":  "たけのこカレー",
+        "date":  "9月9日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "171",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "1月5日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "170",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "1月6日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "169",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "1月19日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "168",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "1月20日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "166",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "1月27日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "162",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "1月28日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "161",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "2月7日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "159",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "2月16日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "158",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "3月7日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "155",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "3月20日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "154",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "4月11日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "150",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "4月16日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "149",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "4月20日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "148",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "4月25日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "146",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "6月15日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "145",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "7月20日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "143",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "8月8日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "142",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "8月9日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "141",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "8月15日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "140",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月6日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "134",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月21日"
+    },
+    {
+        "qty":  24,
+        "staff":  "",
+        "destination":  "110",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月26日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "110",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月27日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "98",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月29日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "97",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月30日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "96",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "10月18日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "69",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "10月31日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "65",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月7日"
+    },
+    {
+        "qty":  8,
+        "staff":  "",
+        "destination":  "49",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月8日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "48",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月14日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "47",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月21日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "46",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月22日"
+    },
+    {
+        "qty":  41,
+        "staff":  "",
+        "destination":  "23",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月21日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "22",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月29日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "21",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月30日"
+    },
+    {
+        "qty":  20,
+        "staff":  "",
+        "destination":  "1",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "12月7日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "1",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "12月7日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "1",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "12月9日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "1",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "12月10日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "0",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "12月13日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "-1",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "12月26日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "100",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "2月8日"
+    },
+    {
+        "qty":  20,
+        "staff":  "",
+        "destination":  "71",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "4月6日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "70",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "4月10日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "58",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "5月8日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "56",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "5月15日"
+    },
+    {
+        "qty":  8,
+        "staff":  "",
+        "destination":  "47",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "8月1日"
+    },
+    {
+        "qty":  101,
+        "staff":  "105",
+        "destination":  "",
+        "type":  "入荷",
+        "product":  "鴨缶",
+        "date":  "8月25日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "127",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "8月26日"
+    },
+    {
+        "qty":  8,
+        "staff":  "",
+        "destination":  "119",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "8月26日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "115",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月12日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "110",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "9月25日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "108",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "10月3日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "105",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "10月16日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "104",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "10月16日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "102",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月10日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "101",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月13日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "100",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "12月22日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "99",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "2月28日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "98",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "3月29日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "73",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "4月12日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "27",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "7月4日"
+    },
+    {
+        "qty":  5,
+        "staff":  "",
+        "destination":  "20",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "8月21日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "16",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "10月3日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "14",
+        "type":  "出荷",
+        "product":  "鴨缶",
+        "date":  "11月8日"
+    },
+    {
+        "qty":  4417.3499999999995,
+        "staff":  "白米",
+        "destination":  "6,048",
+        "type":  "入荷",
+        "product":  "古今嵯峨米",
+        "date":  "1月12日"
+    },
+    {
+        "qty":  128,
+        "staff":  "302",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月7日"
+    },
+    {
+        "qty":  128,
+        "staff":  "302",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月7日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月12日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月12日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月12日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月12日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月14日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月14日"
+    },
+    {
+        "qty":  40,
+        "staff":  "210",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月16日"
+    },
+    {
+        "qty":  60,
+        "staff":  "302",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月21日"
+    },
+    {
+        "qty":  60,
+        "staff":  "302",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月21日"
+    },
+    {
+        "qty":  20,
+        "staff":  "210",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月24日"
+    },
+    {
+        "qty":  128,
+        "staff":  "302",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月29日"
+    },
+    {
+        "qty":  128,
+        "staff":  "302",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "11月29日"
+    },
+    {
+        "qty":  40,
+        "staff":  "210",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "12月7日"
+    },
+    {
+        "qty":  40,
+        "staff":  "210",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "12月7日"
+    },
+    {
+        "qty":  2,
+        "staff":  "280",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "12月7日"
+    },
+    {
+        "qty":  5,
+        "staff":  "226.8",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "12月9日"
+    },
+    {
+        "qty":  5,
+        "staff":  "226.8",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "12月9日"
+    },
+    {
+        "qty":  3,
+        "staff":  "280",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "12月10日"
+    },
+    {
+        "qty":  7,
+        "staff":  "280",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "12月10日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "1月5日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "1月5日"
+    },
+    {
+        "qty":  20,
+        "staff":  "210",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "1月16日"
+    },
+    {
+        "qty":  20,
+        "staff":  "210",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "2月17日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "5月25日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "5月25日"
+    },
+    {
+        "qty":  20,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "5月27日"
+    },
+    {
+        "qty":  60,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "5月27日"
+    },
+    {
+        "qty":  20,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "5月28日"
+    },
+    {
+        "qty":  60,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "パックごはん",
+        "date":  "5月28日"
+    },
+    {
+        "qty":  10,
+        "staff":  "15,000",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "3月31日"
+    },
+    {
+        "qty":  10,
+        "staff":  "10,800",
+        "destination":  "原槇",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "4月5日"
+    },
+    {
+        "qty":  10,
+        "staff":  "14,580",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "4月15日"
+    },
+    {
+        "qty":  42,
+        "staff":  "",
+        "destination":  "",
+        "type":  "入荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月9日"
+    },
+    {
+        "qty":  6,
+        "staff":  "14,256",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月12日"
+    },
+    {
+        "qty":  4.2,
+        "staff":  "13,860",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月13日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月14日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "2,310",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月16日"
+    },
+    {
+        "qty":  10,
+        "staff":  "23,760",
+        "destination":  "原槇",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月17日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月17日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月18日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月19日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月19日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "2,310",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月20日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月23日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "2,310",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月23日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "6月2日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "2,310",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "6月9日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "2,310",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "6月17日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "2,310",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月4日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月5日"
+    },
+    {
+        "qty":  2.1,
+        "staff":  "6,930",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月7日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月11日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月12日"
+    },
+    {
+        "qty":  3.5,
+        "staff":  "11,550",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月14日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月20日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月20日"
+    },
+    {
+        "qty":  4.2,
+        "staff":  "13,860",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月21日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "宮脇",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月25日"
+    },
+    {
+        "qty":  2.8,
+        "staff":  "9,240",
+        "destination":  "宮脇",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月26日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "4,620",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月1日"
+    },
+    {
+        "qty":  2.1,
+        "staff":  "6,930",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月5日"
+    },
+    {
+        "qty":  3,
+        "staff":  "4,500",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月23日"
+    },
+    {
+        "qty":  1,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月25日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "2,310",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月26日"
+    },
+    {
+        "qty":  90,
+        "staff":  "",
+        "destination":  "",
+        "type":  "入荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月26日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "3,240",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "9月20日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月7日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "宮脇",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月11日"
+    },
+    {
+        "qty":  7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月21日"
+    },
+    {
+        "qty":  3.5,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月22日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月24日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月26日"
+    },
+    {
+        "qty":  8.4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月30日"
+    },
+    {
+        "qty":  6.3,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月1日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月12日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月12日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月12日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月16日"
+    },
+    {
+        "qty":  4.2,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月22日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月23日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月26日"
+    },
+    {
+        "qty":  10,
+        "staff":  "16,200",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "1月13日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "1月16日"
+    },
+    {
+        "qty":  3.15,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "1月27日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "3月10日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "3月11日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "3月24日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "4月19日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月7日"
+    },
+    {
+        "qty":  4.2,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月3日"
+    },
+    {
+        "qty":  2.1,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月19日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "3月13日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "4月17日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "4月15日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "平井",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "4月20日"
+    },
+    {
+        "qty":  13.2,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月7日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "6月2日"
+    },
+    {
+        "qty":  17.5,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "6月4日"
+    },
+    {
+        "qty":  0.4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "7月5日"
+    },
+    {
+        "qty":  13.2,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "8月19日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "10月7日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月15日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月25日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "西村",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "11月29日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "原槇",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月10日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "増永",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "12月10日"
+    },
+    {
+        "qty":  1.05,
+        "staff":  "",
+        "destination":  "平井",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "3月21日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "",
+        "destination":  "下山",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月10日"
+    },
+    {
+        "qty":  1.4,
+        "staff":  "",
+        "destination":  "下山",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月10日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "下山",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月12日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "下山",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月26日"
+    },
+    {
+        "qty":  0.35,
+        "staff":  "",
+        "destination":  "下山",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "5月27日"
+    },
+    {
+        "qty":  0.7,
+        "staff":  "",
+        "destination":  "下山",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "6月10日"
+    },
+    {
+        "qty":  5.6,
+        "staff":  "",
+        "destination":  "清本",
+        "type":  "出荷",
+        "product":  "たけのこ水煮",
+        "date":  "4月25日"
+    },
+    {
+        "qty":  12,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月18日"
+    },
+    {
+        "qty":  8,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月24日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月27日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "3月27日"
+    },
+    {
+        "qty":  16,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "3月31日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月1日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月3日"
+    },
+    {
+        "qty":  11,
+        "staff":  "17,820",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月10日"
+    },
+    {
+        "qty":  10,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月11日"
+    },
+    {
+        "qty":  3.5,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月11日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月14日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月14日"
+    },
+    {
+        "qty":  3,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月14日"
+    },
+    {
+        "qty":  16,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月15日"
+    },
+    {
+        "qty":  6,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月16日"
+    },
+    {
+        "qty":  1,
+        "staff":  "1,620",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月16日"
+    },
+    {
+        "qty":  3,
+        "staff":  "4,860",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月18日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月18日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月22日"
+    },
+    {
+        "qty":  5,
+        "staff":  "8,100",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月22日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月24日"
+    },
+    {
+        "qty":  2.5,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月25日"
+    },
+    {
+        "qty":  8,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "3月30日"
+    },
+    {
+        "qty":  10,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月2日"
+    },
+    {
+        "qty":  8,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月2日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月3日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月6日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月7日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月9日"
+    },
+    {
+        "qty":  30,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月13日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月13日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月14日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月15日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月16日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月17日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月17日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月20日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月20日"
+    },
+    {
+        "qty":  3.4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月21日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月22日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月22日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月23日"
+    },
+    {
+        "qty":  4,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月25日"
+    },
+    {
+        "qty":  2,
+        "staff":  "",
+        "destination":  "販売",
+        "type":  "出荷",
+        "product":  "朝掘りたけのこ",
+        "date":  "4月27日"
+    }
+]

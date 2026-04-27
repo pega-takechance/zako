@@ -1,0 +1,17 @@
+{
+  "name": "出荷記録管理システム LogisticsPro",
+  "short_name": "出荷記録",
+  "description": "スマホで簡単に製品の出荷記録を管理できるシステムです。",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
